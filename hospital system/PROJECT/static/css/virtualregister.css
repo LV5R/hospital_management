@@ -1,0 +1,128 @@
+.section-title {
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    color: #2b2d42;
+    letter-spacing: 0.5px;
+}
+
+.pricing .row {
+    padding-top: 20px;
+}
+
+.card {
+    margin-top: 50px;
+    border-radius: 20px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(98, 0, 238, 0.15);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(98, 0, 238, 0.25);
+}
+
+.bg-dark {
+    background-color: #1a1b4b;
+    background-image: linear-gradient(135deg, #1a1b4b 0%, #4b0082 100%);
+    border-bottom: 3px solid #c77dff;
+}
+
+label {
+    color: #1a1b4b;
+    margin-top: 15px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+}
+
+.jumbotron {
+    background-color: #3c096c;
+    background-image: linear-gradient(145deg, #3c096c 0%, #5a189a 50%, #7b2cbf 100%);
+    color: #f8f9fa;
+    padding: 60px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(91, 33, 182, 0.4);
+}
+
+#gender,
+#slot,
+#dept {
+    width: 300px;
+    border-radius: 6px;
+    background: #f8f9ff;
+    border: 1px solid #bdb2ff;
+    padding: 6px;
+    font-family: "Nunito", sans-serif;
+    font-size: 16px;
+    color: #2b2d42;
+}
+
+.form-group input {
+    width: 300px;
+    border: none;
+    border-bottom: 2px solid #5a189a;
+    outline: none;
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-family: "Nunito", sans-serif;
+    background-color: transparent;
+    color: #2b2d42;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.form-group input:focus {
+    border-bottom: 2px solid #9d4edd;
+    background-color: #f3f0ff;
+}
+
+.form-group input:hover {
+    background-color: #f3f0ff;
+}
+
+option {
+    border: none;
+    border-bottom: 2px solid #9d4edd;
+    font-size: 17px;
+    background: #ffffff;
+    color: #2b2d42;
+}
+
+#btn {
+    background-color: #5a189a;
+    background-image: linear-gradient(135deg, #5a189a 0%, #9d4edd 100%);
+    border-radius: 12px;
+    border: none;
+    width: 300px;
+    color: #ffffff;
+    font-size: 18px;
+    font-family: "Inter", sans-serif;
+    padding: 10px 0;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+#btn:hover {
+    background-image: linear-gradient(135deg, #7b2cbf 0%, #c77dff 100%);
+    transform: scale(1.05);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(157, 78, 221, 0.3);
+}
+
+input::placeholder {
+    color: #8d99ae;
+    font-size: 15px;
+}
+
+.form-group input:focus::placeholder {
+    color: #adb5bd;
+}
+
+body {
+    background-color: #f4f0ff;
+    font-family: "Nunito", sans-serif;
+    color: #2b2d42;
+    line-height: 1.6;
+}
+
